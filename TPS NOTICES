@@ -1,0 +1,13 @@
+This application contains or depends upon third-party software components.
+Such components are not owned by the copyright owner of Spritzy and remain subject to their respective copyright notices and license terms.
+
+The inclusion of third-party software does not grant any ownership, license, or other rights in the proprietary source code of Spritzy except as expressly required by the applicable third-party licenses.
+
+1. AndroidX Media3 / ExoPlayer
+2. AndroidX Libraries
+3. Kotlin
+
+NOTICE:
+All third-party trademarks, copyrights, and software remain the property of their respective owners.
+Except for the third-party components identified above, the source code, application-specific architecture, user interface, graphics, branding, and other original materials created specifically for Spritzy are proprietary to the copyright owner of Spritzy unless expressly stated otherwise.
+
